@@ -1,0 +1,4 @@
+pixel_size_um: 1.0
+marker_baseline_points: 3
+marker_onset_z: 3.0
+minimum_object_area_px: 50
